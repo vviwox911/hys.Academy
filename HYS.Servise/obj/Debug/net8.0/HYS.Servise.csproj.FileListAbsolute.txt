@@ -1,0 +1,15 @@
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\bin\Debug\net8.0\HYS.Servise.deps.json
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\bin\Debug\net8.0\HYS.Servise.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\bin\Debug\net8.0\HYS.Servise.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\bin\Debug\net8.0\HYS.Core.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\bin\Debug\net8.0\HYS.Core.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.csproj.AssemblyReference.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.AssemblyInfoInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.AssemblyInfo.cs
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Serv.1F85AE02.Up2Date
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\refint\HYS.Servise.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\HYS.Servise.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Servise\obj\Debug\net8.0\ref\HYS.Servise.dll

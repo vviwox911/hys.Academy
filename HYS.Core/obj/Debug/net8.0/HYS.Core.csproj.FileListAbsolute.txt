@@ -1,0 +1,11 @@
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\bin\Debug\net8.0\HYS.Core.deps.json
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\bin\Debug\net8.0\HYS.Core.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\bin\Debug\net8.0\HYS.Core.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.AssemblyInfoInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.AssemblyInfo.cs
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\refint\HYS.Core.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\HYS.Core.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Core\obj\Debug\net8.0\ref\HYS.Core.dll

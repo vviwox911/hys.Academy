@@ -1,0 +1,451 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\imeetingschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\imeetingschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\repositories\\meetingschedulerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\repositories\\meetingschedulerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\contracts\\schedulerespoce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\contracts\\schedulerespoce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\contracts\\usersresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\contracts\\usersresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\contracts\\schedulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\contracts\\schedulerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\controllers\\meetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\imeetingschedulerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\imeetingschedulerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\repositories\\meetingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\repositories\\meetingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.servise\\services\\meetingschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|solutionrelative:hys.servise\\services\\meetingschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\repositories\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679205C3-5F86-46B6-B315-09B0D7C55F25}|HYS.API\\HYS.API.csproj|solutionrelative:hys.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\configurations\\meetingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\configurations\\meetingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.servise\\services\\meetingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|solutionrelative:hys.servise\\services\\meetingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.servise\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C6A3568-D400-4285-BC51-1E432BF558C8}|HYS.Servise\\HYS.Service.csproj|solutionrelative:hys.servise\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\imeetingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\imeetingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\imeetingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\imeetingsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\abstractions\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\abstractions\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\meetingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\meetingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\models\\meeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075D46C8-0247-4674-9B39-1016689CC823}|HYS.Core\\HYS.Core.csproj|solutionrelative:hys.core\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\entities\\userentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|c:\\users\\dima\\documents\\hys\\hys\\hys.data\\entities\\meetingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760F4874-72A0-4AED-91E1-4542C539F8B1}|HYS.Data\\HYS.Data.csproj|solutionrelative:hys.data\\entities\\meetingentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 231,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MeetingsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\MeetingsRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Repositories\\MeetingsRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\MeetingsRepository.cs",
+              "RelativeToolTip": "HYS.Data\\Repositories\\MeetingsRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:52:24.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMeetingSchedulerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingSchedulerRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IMeetingSchedulerRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingSchedulerRepository.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IMeetingSchedulerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:47:25.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IMeetingsService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingsService.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IMeetingsService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingsService.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IMeetingsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:23:30.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IMeetingsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingsRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IMeetingsRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingsRepository.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IMeetingsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:20:20.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MeetingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Controllers\\MeetingsController.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Controllers\\MeetingsController.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Controllers\\MeetingsController.cs*",
+              "RelativeToolTip": "HYS.API\\Controllers\\MeetingsController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:57:36.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MeetingsService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\MeetingsService.cs",
+              "RelativeDocumentMoniker": "HYS.Servise\\Services\\MeetingsService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\MeetingsService.cs",
+              "RelativeToolTip": "HYS.Servise\\Services\\MeetingsService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAlwCsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:01:25.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MeetingEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Entities\\MeetingEntity.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Entities\\MeetingEntity.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Entities\\MeetingEntity.cs",
+              "RelativeToolTip": "HYS.Data\\Entities\\MeetingEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:06:48.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Meeting.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Models\\Meeting.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Models\\Meeting.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Models\\Meeting.cs",
+              "RelativeToolTip": "HYS.Core\\Models\\Meeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:02:38.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MeetingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\MeetingDbContext.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\MeetingDbContext.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\MeetingDbContext.cs",
+              "RelativeToolTip": "HYS.Data\\MeetingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:08:12.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MeetingSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\MeetingSchedulerService.cs",
+              "RelativeDocumentMoniker": "HYS.Servise\\Services\\MeetingSchedulerService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\MeetingSchedulerService.cs",
+              "RelativeToolTip": "HYS.Servise\\Services\\MeetingSchedulerService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAWwBMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:59:52.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IMeetingSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingSchedulerService.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IMeetingSchedulerService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IMeetingSchedulerService.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IMeetingSchedulerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:59:12.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Program.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Program.cs",
+              "RelativeToolTip": "HYS.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:49:31.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MeetingSchedulerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\MeetingSchedulerRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Repositories\\MeetingSchedulerRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\MeetingSchedulerRepository.cs",
+              "RelativeToolTip": "HYS.Data\\Repositories\\MeetingSchedulerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:50:55.09Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScheduleRespoce.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\ScheduleRespoce.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Contracts\\ScheduleRespoce.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\ScheduleRespoce.cs",
+              "RelativeToolTip": "HYS.API\\Contracts\\ScheduleRespoce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:33:11.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MeetingConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Configurations\\MeetingConfiguration.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Configurations\\MeetingConfiguration.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Configurations\\MeetingConfiguration.cs",
+              "RelativeToolTip": "HYS.Data\\Configurations\\MeetingConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:13:17.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Models\\User.cs",
+              "RelativeToolTip": "HYS.Core\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:56:06.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "HYS.Servise\\Services\\UsersService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Servise\\Services\\UsersService.cs",
+              "RelativeToolTip": "HYS.Servise\\Services\\UsersService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:57:01.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Entities\\UserEntity.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Entities\\UserEntity.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Entities\\UserEntity.cs",
+              "RelativeToolTip": "HYS.Data\\Entities\\UserEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:56:42.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\UsersRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Repositories\\UsersRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Repositories\\UsersRepository.cs",
+              "RelativeToolTip": "HYS.Data\\Repositories\\UsersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:43:00.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "HYS.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:55:31.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IUsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IUsersRepository.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IUsersRepository.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IUsersRepository.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IUsersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:59:04.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\UsersResponse.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Contracts\\UsersResponse.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\UsersResponse.cs",
+              "RelativeToolTip": "HYS.API\\Contracts\\UsersResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T17:09:12.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "HYS.Data\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Data\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "HYS.Data\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:58:38.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUsersService.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IUsersService.cs",
+              "RelativeDocumentMoniker": "HYS.Core\\Abstractions\\IUsersService.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.Core\\Abstractions\\IUsersService.cs",
+              "RelativeToolTip": "HYS.Core\\Abstractions\\IUsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:59:02.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScheduleRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\ScheduleRequest.cs",
+              "RelativeDocumentMoniker": "HYS.API\\Contracts\\ScheduleRequest.cs",
+              "ToolTip": "C:\\Users\\Dima\\Documents\\HYS\\HYS\\HYS.API\\Contracts\\ScheduleRequest.cs",
+              "RelativeToolTip": "HYS.API\\Contracts\\ScheduleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T17:09:56.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

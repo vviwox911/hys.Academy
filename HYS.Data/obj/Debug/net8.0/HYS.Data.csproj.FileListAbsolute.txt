@@ -1,0 +1,15 @@
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\bin\Debug\net8.0\HYS.Data.deps.json
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\bin\Debug\net8.0\HYS.Data.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\bin\Debug\net8.0\HYS.Data.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\bin\Debug\net8.0\HYS.Core.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\bin\Debug\net8.0\HYS.Core.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.csproj.AssemblyReference.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.AssemblyInfoInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.AssemblyInfo.cs
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.csproj.CoreCompileInputs.cache
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.csproj.Up2Date
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\refint\HYS.Data.dll
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\HYS.Data.pdb
+C:\Users\Dima\Documents\HYS\HYS\HYS.Data\obj\Debug\net8.0\ref\HYS.Data.dll
